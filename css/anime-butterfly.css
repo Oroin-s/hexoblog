@@ -48,25 +48,90 @@ body {
   text-shadow: 0 0 10px rgba(242,140,175,.35);
 }
 
+/* 全站透明磨砂玻璃卡片 */
 #content-inner .layout > div:first-child,
 .card-widget,
 #post,
-#page {
-  background: rgba(255,255,255,.78) !important;
-  border: 1px solid rgba(255,255,255,.82);
-  border-radius: 18px;
-  box-shadow: 0 10px 30px rgba(172,150,190,.14);
-  backdrop-filter: blur(12px);
-}
-
-#aside-content .card-widget,
+#page,
 #recent-posts > .recent-post-item,
 #post-comment .comment-head,
 .pagination-post,
-.relatedPosts > .relatedPosts-list {
-  background: rgba(255,255,255,.72) !important;
-  border: 1px solid rgba(242,140,175,.16);
-  border-radius: 16px !important;
+.relatedPosts > .relatedPosts-list,
+#pagination,
+#archive,
+#category,
+#tag,
+.category-lists,
+.tag-cloud-list,
+.flink-list {
+  background: rgba(255,255,255,.48) !important;
+  border: 1px solid rgba(255,255,255,.72) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 32px rgba(166,135,157,.16), inset 0 1px 0 rgba(255,255,255,.8) !important;
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+}
+
+/* 侧栏卡片略微透明，层次更柔和 */
+#aside-content .card-widget {
+  background: rgba(255,255,255,.42) !important;
+}
+
+/* 文章列表悬停 */
+#recent-posts > .recent-post-item:hover {
+  background: rgba(255,255,255,.64) !important;
+  border-color: rgba(242,140,175,.48) !important;
+  box-shadow: 0 14px 34px rgba(242,140,175,.2), inset 0 1px 0 rgba(255,255,255,.9) !important;
+}
+
+/* 页面容器透明，让背景图透出 */
+#page,
+#body-wrap,
+#content-inner,
+.layout,
+.layout > div:first-child,
+#recent-posts,
+#article-container,
+#post .post-content,
+#page .page-content {
+  background: transparent !important;
+}
+
+/* 内部内容区域保持透明 */
+#article-container,
+#post .post-content,
+#page .page-content {
+  background: transparent !important;
+}
+
+/* 重新确保所有卡片保持磨砂玻璃 */
+#content-inner .layout > div:first-child,
+.card-widget,
+#post,
+#page,
+#recent-posts > .recent-post-item,
+#post-comment .comment-head,
+.pagination-post,
+.relatedPosts > .relatedPosts-list,
+#archive,
+#category,
+#tag,
+.category-lists,
+.tag-cloud-list,
+.flink-list {
+  background: rgba(255,255,255,.48) !important;
+  border: 1px solid rgba(255,255,255,.72) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 32px rgba(166,135,157,.16), inset 0 1px 0 rgba(255,255,255,.8) !important;
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+}
+
+/* 输入框与搜索框 */
+input, textarea, .search-dialog {
+  background: rgba(255,255,255,.58) !important;
+  border: 1px solid rgba(255,255,255,.75) !important;
+  backdrop-filter: blur(14px);
 }
 
 #site-title, #site-subtitle,
