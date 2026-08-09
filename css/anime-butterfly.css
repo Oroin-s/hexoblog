@@ -27,9 +27,16 @@ body {
   background: linear-gradient(135deg, rgba(255,220,232,.78), rgba(211,242,252,.76)) !important;
 }
 
+/* Banner 透明遮罩：保留图片原色 */
 #page-header.full_page::before,
 #page-header.not-home-page::before {
-  background: linear-gradient(135deg, rgba(255,255,255,.25), rgba(255,182,211,.22)) !important;
+  background: transparent !important;
+  opacity: 0 !important;
+}
+
+#page-header.full_page,
+#page-header.not-home-page {
+  background-color: transparent !important;
 }
 
 #nav {
