@@ -24,19 +24,33 @@ body {
 
 #page-header.full_page,
 #page-header.not-home-page {
-  background: linear-gradient(135deg, rgba(255,220,232,.78), rgba(211,242,252,.76)) !important;
+  background: transparent !important;
 }
 
-/* Banner 透明遮罩：保留图片原色 */
+/* Banner 完全透明：不加遮罩、不模糊、不渐变 */
 #page-header.full_page::before,
 #page-header.not-home-page::before {
   background: transparent !important;
   opacity: 0 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 #page-header.full_page,
-#page-header.not-home-page {
-  background-color: transparent !important;
+#page-header.not-home-page,
+#page-header.full_page .site-info,
+#page-header.not-home-page .site-info {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+#page-header #site-title,
+#page-header #site-subtitle,
+#page-header .scroll-down i {
+  text-shadow: 0 2px 8px rgba(60, 45, 55, .42) !important;
 }
 
 #nav {
