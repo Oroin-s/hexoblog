@@ -39,7 +39,7 @@
       container: playerBox,
       mini: false,
       autoplay: false,
-      theme: '#ff72ad',
+      theme: '#f28caf',
       loop: 'all',
       order: 'list',
       preload: 'metadata',

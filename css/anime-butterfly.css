@@ -1,61 +1,76 @@
-/* Oroin Butterfly 二次元风格 */
+/* Oroin Butterfly 浅色二次元风格 */
 :root {
-  --anime-pink: #ff72ad;
-  --anime-purple: #9d7bff;
-  --anime-blue: #71d7ff;
+  --anime-pink: #f28caf;
+  --anime-pink-light: #ffd9e5;
+  --anime-blue: #79c9e8;
+  --anime-blue-light: #dff6ff;
+  --anime-cream: #fffafd;
+  --anime-text: #5e5360;
 }
 
 body {
   background:
-    radial-gradient(circle at 10% 15%, rgba(157,123,255,.28), transparent 25%),
-    radial-gradient(circle at 90% 80%, rgba(255,114,173,.22), transparent 28%),
-    linear-gradient(135deg, #18162d 0%, #282044 52%, #35244c 100%) !important;
-  color: #eeeaff;
+    radial-gradient(circle at 8% 12%, rgba(255,205,222,.65), transparent 27%),
+    radial-gradient(circle at 92% 78%, rgba(188,235,249,.58), transparent 30%),
+    linear-gradient(135deg, #fffafd 0%, #fff5f8 52%, #f2fbff 100%) !important;
+  color: var(--anime-text) !important;
 }
 
 #page-header.full_page,
 #page-header.not-home-page {
-  background: linear-gradient(135deg, rgba(24,22,45,.35), rgba(255,114,173,.18)) !important;
+  background: linear-gradient(135deg, rgba(255,220,232,.78), rgba(211,242,252,.76)) !important;
 }
 
 #page-header.full_page::before,
 #page-header.not-home-page::before {
-  background: linear-gradient(135deg, rgba(24,22,45,.4), rgba(157,123,255,.3)) !important;
+  background: linear-gradient(135deg, rgba(255,255,255,.25), rgba(255,182,211,.22)) !important;
 }
 
 #nav {
-  background: rgba(24,22,45,.82) !important;
-  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,.84) !important;
+  box-shadow: 0 2px 18px rgba(171,146,180,.14) !important;
+  backdrop-filter: blur(14px);
+}
+
+#nav a, #nav .site-page, #nav #blog-info .site-name {
+  color: #655b75 !important;
 }
 
 #nav a:hover, #nav .site-page:hover,
 #nav .menus_item:hover > .site-page {
   color: var(--anime-pink) !important;
-  text-shadow: 0 0 12px rgba(255,114,173,.8);
+  text-shadow: 0 0 10px rgba(242,140,175,.35);
 }
 
 #content-inner .layout > div:first-child,
 .card-widget,
 #post,
 #page {
-  background: rgba(29,26,55,.78) !important;
-  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.78) !important;
+  border: 1px solid rgba(255,255,255,.82);
   border-radius: 18px;
-  box-shadow: 0 12px 35px rgba(0,0,0,.25);
-  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(172,150,190,.14);
+  backdrop-filter: blur(12px);
 }
 
-#aside-content .card-widget {
-  background: rgba(29,26,55,.72) !important;
+#aside-content .card-widget,
+#recent-posts > .recent-post-item,
+#post-comment .comment-head,
+.pagination-post,
+.relatedPosts > .relatedPosts-list {
+  background: rgba(255,255,255,.72) !important;
+  border: 1px solid rgba(242,140,175,.16);
+  border-radius: 16px !important;
 }
 
 #site-title, #site-subtitle,
 #page-header h1, #page-header h2 {
-  text-shadow: 0 0 18px rgba(255,114,173,.65);
+  color: #fff !important;
+  text-shadow: 0 2px 12px rgba(116,91,130,.3);
 }
 
 #site-subtitle {
-  color: #ffd1e5 !important;
+  color: #fff4fa !important;
 }
 
 #post-info .post-title,
@@ -63,57 +78,91 @@ body {
 #post .post-content h1,
 #post .post-content h2,
 #post .post-content h3 {
-  color: #ffadd0 !important;
-  text-shadow: 0 0 10px rgba(255,114,173,.3);
+  color: #8c6d9d !important;
+  text-shadow: none;
 }
 
 #aside-content .card-info .author-info__name,
 #aside-content .card-info .author-info__description {
-  color: #ffd1e5 !important;
+  color: #71647c !important;
 }
 
 #aside-content .card-info .author-info__name {
-  text-shadow: 0 0 12px rgba(157,123,255,.8);
-}
-
-#recent-posts > .recent-post-item,
-#post-comment .comment-head,
-.pagination-post,
-.relatedPosts > .relatedPosts-list {
-  background: rgba(29,26,55,.72) !important;
-  border: 1px solid rgba(255,255,255,.1);
-  border-radius: 16px !important;
+  text-shadow: 0 2px 8px rgba(157,139,232,.25);
 }
 
 #recent-posts > .recent-post-item:hover {
-  border-color: rgba(255,114,173,.65);
-  box-shadow: 0 8px 25px rgba(255,114,173,.2);
+  border-color: rgba(242,140,175,.5);
+  box-shadow: 0 8px 24px rgba(242,140,175,.18);
   transform: translateY(-3px);
 }
 
 #post-info .post-meta__tag-list a,
 #article-container .tag-cloud a,
 #article-container .categories-card a {
-  color: #ff9fc9 !important;
+  color: #db7199 !important;
 }
 
 #rightside > div > button,
 #rightside > div > a {
-  background: linear-gradient(135deg, var(--anime-pink), var(--anime-purple)) !important;
+  background: linear-gradient(135deg, var(--anime-pink), var(--anime-blue)) !important;
+  color: #fff !important;
   border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(242,140,175,.25);
 }
 
 blockquote {
   border-left-color: var(--anime-pink) !important;
-  background: rgba(255,114,173,.1) !important;
+  background: rgba(255,205,222,.22) !important;
+  color: #75657f !important;
 }
 
 #footer {
-  background: rgba(24,22,45,.75) !important;
+  background: rgba(255,255,255,.65) !important;
+  color: #80758a !important;
+}
+
+#footer-wrap, #footer-wrap a { color: #80758a !important; }
+
+/* 浅色播放器 */
+#oroin-aplayer {
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  opacity: .98 !important;
+}
+
+#oroin-aplayer .aplayer {
+  margin: 0 !important;
+  background: rgba(255,255,255,.96) !important;
+  box-shadow: 0 -4px 22px rgba(180,145,180,.16) !important;
+  border: 1px solid rgba(242,140,175,.22);
+  border-radius: 0 !important;
+}
+
+#oroin-aplayer .aplayer .aplayer-info {
+  border-top: 1px solid rgba(242,140,175,.15) !important;
+}
+
+#oroin-aplayer .aplayer .aplayer-title,
+#oroin-aplayer .aplayer .aplayer-author {
+  color: #716275 !important;
+}
+
+#oroin-aplayer .aplayer .aplayer-list {
+  max-height: 180px !important;
+  background: rgba(255,255,255,.98) !important;
+}
+
+#oroin-aplayer .aplayer .aplayer-list-light {
+  background: #fff0f5 !important;
+  color: #d56d96 !important;
 }
 
 /* 移动端 */
 @media screen and (max-width: 768px) {
   #page, #post, .card-widget { border-radius: 14px; }
   #site-title { font-size: 2rem !important; }
+  #oroin-aplayer { left: 0 !important; right: 0 !important; bottom: 0 !important; width: 100% !important; }
 }
