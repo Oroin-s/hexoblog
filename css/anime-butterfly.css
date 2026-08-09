@@ -1,0 +1,119 @@
+/* Oroin Butterfly 二次元风格 */
+:root {
+  --anime-pink: #ff72ad;
+  --anime-purple: #9d7bff;
+  --anime-blue: #71d7ff;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 15%, rgba(157,123,255,.28), transparent 25%),
+    radial-gradient(circle at 90% 80%, rgba(255,114,173,.22), transparent 28%),
+    linear-gradient(135deg, #18162d 0%, #282044 52%, #35244c 100%) !important;
+  color: #eeeaff;
+}
+
+#page-header.full_page,
+#page-header.not-home-page {
+  background: linear-gradient(135deg, rgba(24,22,45,.35), rgba(255,114,173,.18)) !important;
+}
+
+#page-header.full_page::before,
+#page-header.not-home-page::before {
+  background: linear-gradient(135deg, rgba(24,22,45,.4), rgba(157,123,255,.3)) !important;
+}
+
+#nav {
+  background: rgba(24,22,45,.82) !important;
+  backdrop-filter: blur(12px);
+}
+
+#nav a:hover, #nav .site-page:hover,
+#nav .menus_item:hover > .site-page {
+  color: var(--anime-pink) !important;
+  text-shadow: 0 0 12px rgba(255,114,173,.8);
+}
+
+#content-inner .layout > div:first-child,
+.card-widget,
+#post,
+#page {
+  background: rgba(29,26,55,.78) !important;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,.25);
+  backdrop-filter: blur(10px);
+}
+
+#aside-content .card-widget {
+  background: rgba(29,26,55,.72) !important;
+}
+
+#site-title, #site-subtitle,
+#page-header h1, #page-header h2 {
+  text-shadow: 0 0 18px rgba(255,114,173,.65);
+}
+
+#site-subtitle {
+  color: #ffd1e5 !important;
+}
+
+#post-info .post-title,
+.article-title,
+#post .post-content h1,
+#post .post-content h2,
+#post .post-content h3 {
+  color: #ffadd0 !important;
+  text-shadow: 0 0 10px rgba(255,114,173,.3);
+}
+
+#aside-content .card-info .author-info__name,
+#aside-content .card-info .author-info__description {
+  color: #ffd1e5 !important;
+}
+
+#aside-content .card-info .author-info__name {
+  text-shadow: 0 0 12px rgba(157,123,255,.8);
+}
+
+#recent-posts > .recent-post-item,
+#post-comment .comment-head,
+.pagination-post,
+.relatedPosts > .relatedPosts-list {
+  background: rgba(29,26,55,.72) !important;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 16px !important;
+}
+
+#recent-posts > .recent-post-item:hover {
+  border-color: rgba(255,114,173,.65);
+  box-shadow: 0 8px 25px rgba(255,114,173,.2);
+  transform: translateY(-3px);
+}
+
+#post-info .post-meta__tag-list a,
+#article-container .tag-cloud a,
+#article-container .categories-card a {
+  color: #ff9fc9 !important;
+}
+
+#rightside > div > button,
+#rightside > div > a {
+  background: linear-gradient(135deg, var(--anime-pink), var(--anime-purple)) !important;
+  border-radius: 50%;
+}
+
+blockquote {
+  border-left-color: var(--anime-pink) !important;
+  background: rgba(255,114,173,.1) !important;
+}
+
+#footer {
+  background: rgba(24,22,45,.75) !important;
+}
+
+/* 移动端 */
+@media screen and (max-width: 768px) {
+  #page, #post, .card-widget { border-radius: 14px; }
+  #site-title { font-size: 2rem !important; }
+}
