@@ -1,0 +1,13 @@
+# 修改这些配置为你自己的信息
+title: 我的个人博客
+subtitle: 记录生活与技术
+description: 这是一个技术博客
+author: 你的名字
+language: zh-CN
+timezone: Asia/Shanghai
+
+# 如果要部署到 GitHub Pages，修改这里
+url: https://你的用户名.github.io
+
+# 主题设置
+theme: butterfly
