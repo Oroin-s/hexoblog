@@ -9,9 +9,7 @@
 }
 
 body {
-  background:
-    linear-gradient(rgba(255,250,253,.82), rgba(242,251,255,.88)),
-    url('/hexoblog/img/anime-background.png') center top / cover fixed no-repeat !important;
+  background: url('/hexoblog/img/anime-background.png') center top / cover fixed no-repeat !important;
   color: var(--anime-text) !important;
 }
 
@@ -27,11 +25,31 @@ body {
   background: transparent !important;
 }
 
-/* Banner 完全透明：不加遮罩、不模糊、不渐变 */
+/* 彻底移除任何遮罩、滤镜和朦胧效果 */
+#page-header::before,
+#page-header::after,
+#footer::before,
+#footer::after,
 #page-header.full_page::before,
 #page-header.not-home-page::before {
+  content: none !important;
   background: transparent !important;
   opacity: 0 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  filter: none !important;
+}
+
+#page-header,
+#page-header.full_page,
+#page-header.not-home-page,
+#footer,
+#footer-wrap,
+#nav,
+#nav.show,
+#body-wrap,
+#content-inner {
+  filter: none !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
