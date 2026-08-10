@@ -9,7 +9,8 @@
 }
 
 body {
-  background: url('/hexoblog/img/anime-background.png') center top / cover fixed no-repeat !important;
+  background: #fdf7fa url('/hexoblog/img/anime-background.png') center center / auto 100% fixed no-repeat !important;
+  image-rendering: auto;
   color: var(--anime-text) !important;
 }
 
