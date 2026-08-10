@@ -56,7 +56,7 @@ body {
 #nav {
   background: rgba(255,255,255,.84) !important;
   box-shadow: 0 2px 18px rgba(171,146,180,.14) !important;
-  backdrop-filter: blur(14px);
+  backdrop-filter: none !important;
 }
 
 #nav a, #nav .site-page, #nav #blog-info .site-name {
@@ -85,17 +85,17 @@ body {
 .category-lists,
 .tag-cloud-list,
 .flink-list {
-  background: rgba(255,255,255,.48) !important;
+  background: rgba(255,255,255,.62) !important;
   border: 1px solid rgba(255,255,255,.72) !important;
   border-radius: 18px !important;
   box-shadow: 0 12px 32px rgba(166,135,157,.16), inset 0 1px 0 rgba(255,255,255,.8) !important;
-  backdrop-filter: blur(18px) saturate(135%);
-  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 /* 侧栏卡片略微透明，层次更柔和 */
 #aside-content .card-widget {
-  background: rgba(255,255,255,.42) !important;
+  background: rgba(255,255,255,.56) !important;
 }
 
 /* 文章列表悬停 */
@@ -140,19 +140,19 @@ body {
 .category-lists,
 .tag-cloud-list,
 .flink-list {
-  background: rgba(255,255,255,.48) !important;
+  background: rgba(255,255,255,.62) !important;
   border: 1px solid rgba(255,255,255,.72) !important;
   border-radius: 18px !important;
   box-shadow: 0 12px 32px rgba(166,135,157,.16), inset 0 1px 0 rgba(255,255,255,.8) !important;
-  backdrop-filter: blur(18px) saturate(135%);
-  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 /* 输入框与搜索框 */
 input, textarea, .search-dialog {
   background: rgba(255,255,255,.58) !important;
   border: 1px solid rgba(255,255,255,.75) !important;
-  backdrop-filter: blur(14px);
+  backdrop-filter: none !important;
 }
 
 #site-title, #site-subtitle,
