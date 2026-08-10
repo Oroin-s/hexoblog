@@ -72,6 +72,15 @@ body {
   text-shadow: 0 2px 8px rgba(60, 45, 55, .42) !important;
 }
 
+/* 导航栏 logo 圆形显示 */
+#nav .site-icon {
+  border-radius: 50% !important;
+  object-fit: cover;
+  width: 28px !important;
+  height: 28px !important;
+  border: 2px solid rgba(242,140,175,.6);
+}
+
 #nav {
   background: rgba(255,255,255,.84) !important;
   box-shadow: 0 2px 18px rgba(171,146,180,.14) !important;
